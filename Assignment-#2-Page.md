@@ -1,4 +1,4 @@
 Ting-Nan:
-1. What was the most challenging part of this assignment? The most challenging part is the first part because we have to use a lot of commands to clone the repository from Git Hub.
+1. What was the most challenging part of this assignment? The most challenging part is the first part because we have to use a lot of commands to clone and create branches in the repository.
 2. In your opinion what was the most valuable part of this assignment? I think the first part and second part, it help us to organize our project in the future. 
 3. What about this assignment would you change for the next section? The third if we can have more details to teach us to save images to the repository and make a permalink is helpful for us.
