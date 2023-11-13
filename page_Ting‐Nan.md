@@ -1,1 +1,0 @@
-![](https://github.com/Ting-Nan/HelloWorld_Assignment2/blob/main/wiki_images/Ting-Nan_picture.png)
